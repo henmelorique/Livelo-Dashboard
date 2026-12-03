@@ -1,5 +1,5 @@
 {
- "exported_at": "2026-12-02T07:23:19.045491+00:00",
+ "exported_at": "2026-12-03T12:08:26.065529+00:00",
  "partners": [
   {
    "id": 1,
@@ -16,7 +16,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -763,6 +763,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -785,7 +792,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -1532,6 +1539,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -1554,7 +1568,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -2301,6 +2315,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -2323,7 +2344,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -3070,6 +3091,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -3092,7 +3120,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 50.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -3839,6 +3867,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -3861,7 +3896,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -4612,6 +4647,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -4630,7 +4672,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -5381,6 +5423,13 @@
      "points_is_up_to": false,
      "points_clube": 7.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 7.0,
+     "is_promo": true
     }
    ]
   },
@@ -5399,7 +5448,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -6150,6 +6199,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -6168,7 +6224,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -6919,6 +6975,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -6937,7 +7000,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -7688,6 +7751,13 @@
      "points_is_up_to": true,
      "points_clube": 6.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": 6.0,
+     "is_promo": true
     }
    ]
   },
@@ -7706,7 +7776,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 16.7,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -8457,6 +8527,13 @@
      "points_is_up_to": false,
      "points_clube": 8.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 7.0,
+     "points_is_up_to": false,
+     "points_clube": 8.0,
+     "is_promo": true
     }
    ]
   },
@@ -8475,7 +8552,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 200.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -9222,6 +9299,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 6.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -9244,7 +9328,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -9995,6 +10079,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -10013,7 +10104,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -10764,6 +10855,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 4.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -10782,7 +10880,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -11529,6 +11627,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -11551,7 +11656,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -12298,6 +12403,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 6.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": 6.0,
@@ -12320,7 +12432,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 50.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -13067,6 +13179,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": true,
+     "points_clube": 5.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": true,
      "points_clube": 5.0,
@@ -13089,7 +13208,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -13836,6 +13955,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -13850,15 +13976,15 @@
    "name": "Farmacias App",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/farmacias-app/NCC",
    "currency": "R$",
-   "current_points": 1.0,
+   "current_points": 7.0,
    "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": false,
+   "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -14609,6 +14735,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 7.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -14627,7 +14760,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -15378,6 +15511,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -15396,7 +15536,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -16147,6 +16287,13 @@
      "points_is_up_to": true,
      "points_clube": 3.0,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": 3.0,
+     "is_promo": false
     }
    ]
   },
@@ -16165,7 +16312,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -16916,6 +17063,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -16934,7 +17088,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -17685,6 +17839,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -17703,7 +17864,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -18454,6 +18615,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -18472,7 +18640,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -19223,6 +19391,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -19241,7 +19416,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -19988,6 +20163,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -20010,7 +20192,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -20757,6 +20939,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -20779,7 +20968,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -21526,6 +21715,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -21548,7 +21744,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -22295,6 +22491,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -22317,7 +22520,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -23064,6 +23267,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 4.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 4.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -23086,7 +23296,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -23833,6 +24043,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -23855,7 +24072,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 971.4,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -24602,6 +24819,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 150.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 150.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -24624,7 +24848,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -25371,6 +25595,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -25393,7 +25624,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -26140,6 +26371,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -26162,7 +26400,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -26909,6 +27147,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -26931,7 +27176,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -27678,6 +27923,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 6.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -27700,7 +27952,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -28447,6 +28699,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -28469,7 +28728,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -29220,6 +29479,13 @@
      "points_is_up_to": false,
      "points_clube": 8.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 8.0,
+     "is_promo": true
     }
    ]
   },
@@ -29238,7 +29504,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -29989,6 +30255,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -30007,7 +30280,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -30758,6 +31031,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -30776,7 +31056,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -31527,6 +31807,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -31545,7 +31832,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -32292,6 +32579,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 6.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -32314,7 +32608,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -33065,6 +33359,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -33083,7 +33384,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -33834,6 +34135,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -33852,7 +34160,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -34603,6 +34911,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -34621,7 +34936,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -35368,6 +35683,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -35390,7 +35712,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -36137,6 +36459,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -36159,7 +36488,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -36910,6 +37239,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -36928,7 +37264,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 200.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -37679,6 +38015,13 @@
      "points_is_up_to": false,
      "points_clube": 20.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 15.0,
+     "points_is_up_to": false,
+     "points_clube": 20.0,
+     "is_promo": true
     }
    ]
   },
@@ -37697,7 +38040,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -38448,6 +38791,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -38466,7 +38816,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -39213,6 +39563,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -39235,7 +39592,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -39986,6 +40343,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -40004,7 +40368,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -40755,6 +41119,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -40773,7 +41144,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -41524,6 +41895,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -41542,7 +41920,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -42293,6 +42671,13 @@
      "points_is_up_to": false,
      "points_clube": 3.0,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 3.0,
+     "is_promo": false
     }
    ]
   },
@@ -42311,7 +42696,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -43062,6 +43447,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -43080,7 +43472,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -43831,6 +44223,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 10.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -43849,7 +44248,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -44596,6 +44995,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 8.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": 8.0,
@@ -44618,7 +45024,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -45365,6 +45771,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 8.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": 8.0,
@@ -45387,7 +45800,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -46134,6 +46547,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -46156,7 +46576,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -46903,6 +47323,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -46925,7 +47352,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -47672,6 +48099,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -47694,7 +48128,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -48445,6 +48879,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -48463,7 +48904,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -49214,6 +49655,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -49232,7 +49680,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -49979,6 +50427,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 6.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -50001,7 +50456,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -50752,6 +51207,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -50770,7 +51232,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -51521,6 +51983,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -51539,7 +52008,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -52290,6 +52759,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 12.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -52308,7 +52784,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -53059,6 +53535,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -53077,7 +53560,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -53828,6 +54311,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -53846,7 +54336,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -54597,6 +55087,13 @@
      "points_is_up_to": false,
      "points_clube": 10.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 10.0,
+     "is_promo": true
     }
    ]
   },
@@ -54615,7 +55112,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -55362,6 +55859,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 6.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": 6.0,
@@ -55384,7 +55888,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -56131,6 +56635,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -56153,7 +56664,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -56900,6 +57411,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -56922,7 +57440,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -57669,6 +58187,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -57691,7 +58216,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -58438,6 +58963,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 4.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -58460,7 +58992,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -59207,6 +59739,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -59229,7 +59768,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -59976,6 +60515,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -59998,7 +60544,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -60745,6 +61291,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -60767,7 +61320,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -61514,6 +62067,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -61536,7 +62096,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -62283,6 +62843,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -62305,7 +62872,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -63052,6 +63619,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -63074,7 +63648,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -63821,6 +64395,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -63843,7 +64424,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -64590,6 +65171,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -64612,7 +65200,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -65359,6 +65947,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -65381,7 +65976,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -66132,6 +66727,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -66150,7 +66752,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -66901,6 +67503,13 @@
      "points_is_up_to": false,
      "points_clube": 8.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 8.0,
+     "is_promo": true
     }
    ]
   },
@@ -66919,7 +67528,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -67670,6 +68279,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -67688,7 +68304,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -68435,6 +69051,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -68457,7 +69080,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -69204,6 +69827,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 6.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": 6.0,
@@ -69226,7 +69856,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -69973,6 +70603,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -69995,7 +70632,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -70746,6 +71383,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -70764,7 +71408,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 80.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -71515,6 +72159,13 @@
      "points_is_up_to": false,
      "points_clube": 20.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 18.0,
+     "points_is_up_to": false,
+     "points_clube": 20.0,
+     "is_promo": true
     }
    ]
   },
@@ -71533,7 +72184,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -72280,6 +72931,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -72728,7 +73386,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -73475,6 +74133,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -73497,7 +74162,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -74244,6 +74909,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -74266,7 +74938,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -75013,6 +75685,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -75035,7 +75714,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -75782,6 +76461,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -75804,7 +76490,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 150.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -76551,6 +77237,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": 8.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 5.0,
      "points_is_up_to": false,
      "points_clube": 8.0,
@@ -76573,7 +77266,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -77320,6 +78013,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -77342,7 +78042,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -78089,6 +78789,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -78111,7 +78818,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -78862,6 +79569,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -78880,7 +79594,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -79631,6 +80345,13 @@
      "points_is_up_to": false,
      "points_clube": 8.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 8.0,
+     "is_promo": true
     }
    ]
   },
@@ -79649,7 +80370,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -80400,6 +81121,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -80418,7 +81146,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -81165,6 +81893,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -81187,7 +81922,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -81938,6 +82673,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 10.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -81956,7 +82698,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -82707,6 +83449,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -82725,7 +83474,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -83476,6 +84225,13 @@
      "points_is_up_to": false,
      "points_clube": 17.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 12.0,
+     "points_is_up_to": false,
+     "points_clube": 17.0,
+     "is_promo": true
     }
    ]
   },
@@ -83494,7 +84250,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -84241,6 +84997,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 10.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 10.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -84682,7 +85445,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -85429,6 +86192,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -85541,7 +86311,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -86292,6 +87062,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -86310,7 +87087,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -87061,6 +87838,13 @@
      "points_is_up_to": false,
      "points_clube": 10.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 10.0,
+     "is_promo": true
     }
    ]
   },
@@ -87079,7 +87863,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -87826,6 +88610,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -87848,7 +88639,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -88599,6 +89390,13 @@
      "points_is_up_to": false,
      "points_clube": 6.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 6.0,
+     "is_promo": true
     }
    ]
   },
@@ -88617,7 +89415,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -89364,6 +90162,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -89386,7 +90191,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -90137,6 +90942,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -90155,7 +90967,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -90906,6 +91718,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -90924,7 +91743,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -91675,6 +92494,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -91693,7 +92519,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -92444,6 +93270,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -92462,7 +93295,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -93209,6 +94042,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -93231,7 +94071,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -93982,6 +94822,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 32.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -94000,7 +94847,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -94751,6 +95598,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -94769,7 +95623,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 50.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -95520,6 +96374,13 @@
      "points_is_up_to": false,
      "points_clube": 4.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 4.0,
+     "is_promo": true
     }
    ]
   },
@@ -95538,7 +96399,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -96291,7 +97152,14 @@
      "is_promo": true
     },
     {
-     "captured_at": "2026-12-02T07:23:18.984020",
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 4.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -96314,7 +97182,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -97061,6 +97929,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 10.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": 10.0,
@@ -97789,7 +98664,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -98536,6 +99411,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -98558,7 +99440,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -99305,6 +100187,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -99327,7 +100216,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -100074,6 +100963,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -100522,7 +101418,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -101273,6 +102169,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -101291,7 +102194,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -102042,6 +102945,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -102060,7 +102970,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -102807,6 +103717,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -102829,7 +103746,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -103576,6 +104493,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -103598,7 +104522,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -104349,6 +105273,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 12.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -104367,7 +105298,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -105120,7 +106051,14 @@
      "is_promo": false
     },
     {
-     "captured_at": "2026-12-02T07:23:18.984020",
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 35.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -105143,7 +106081,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -105894,6 +106832,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -105912,7 +106857,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -106663,6 +107608,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -106681,7 +107633,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 50.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -107428,6 +108380,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 6.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": 6.0,
@@ -107450,7 +108409,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -108197,6 +109156,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -108219,7 +109185,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -108966,6 +109932,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 7.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": 7.0,
@@ -108988,7 +109961,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -109735,6 +110708,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 5.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -109757,7 +110737,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -110508,6 +111488,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -110526,7 +111513,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -111277,6 +112264,13 @@
      "points_is_up_to": false,
      "points_clube": 5.0,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 5.0,
+     "is_promo": false
     }
    ]
   },
@@ -111295,7 +112289,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -112042,6 +113036,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 4.0,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": 4.0,
@@ -112064,7 +113065,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -112811,6 +113812,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -113553,7 +114561,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -114304,6 +115312,13 @@
      "points_is_up_to": false,
      "points_clube": 10.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 10.0,
+     "is_promo": true
     }
    ]
   },
@@ -114322,7 +115337,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -115073,6 +116088,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -115091,7 +116113,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -115842,6 +116864,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -115860,7 +116889,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -116611,6 +117640,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -116629,7 +117665,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -117380,6 +118416,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -117398,7 +118441,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -118145,6 +119188,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 5.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -118167,7 +119217,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -118914,6 +119964,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -119362,7 +120419,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -120113,6 +121170,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -120131,7 +121195,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -120882,6 +121946,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 5.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -121529,7 +122600,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -122276,6 +123347,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -122298,7 +123376,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -123045,6 +124123,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 11.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 11.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -123067,7 +124152,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -123814,6 +124899,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -123836,7 +124928,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -124583,6 +125675,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -124605,7 +125704,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -125352,6 +126451,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -125374,7 +126480,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -126121,6 +127227,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -126143,7 +127256,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -126890,6 +128003,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 4.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -126912,7 +128032,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -127659,6 +128779,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -127681,7 +128808,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -128432,6 +129559,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -128450,7 +129584,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -129201,6 +130335,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -129219,7 +130360,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -129966,6 +131107,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 6.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -129988,7 +131136,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -130739,6 +131887,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -130749,15 +131904,15 @@
    "name": "Universal Assistance – Seguro Viagem",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/universal-assistance/AST",
    "currency": "R$",
-   "current_points": 6.0,
+   "current_points": 12.0,
    "current_points_is_up_to": false,
-   "current_points_previous": null,
+   "current_points_previous": 6.0,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": false,
+   "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "variation_pct": 100.0,
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -131508,6 +132663,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 12.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -131526,7 +132688,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -132273,6 +133435,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -132295,7 +133464,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -133042,6 +134211,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -133064,7 +134240,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -133811,6 +134987,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -133833,7 +135016,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -134580,6 +135763,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 4.0,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": 4.0,
@@ -134602,7 +135792,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -135349,6 +136539,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -135371,7 +136568,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -136118,6 +137315,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -136454,7 +137658,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -137201,6 +138405,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -137223,7 +138434,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -137970,6 +139181,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -137992,7 +139210,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -138739,6 +139957,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": 6.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 4.0,
      "points_is_up_to": false,
      "points_clube": 6.0,
@@ -138761,7 +139986,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -139508,6 +140733,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -140159,7 +141391,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -140910,6 +142142,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -140928,7 +142167,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -141679,6 +142918,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -141697,7 +142943,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -142444,6 +143690,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -143186,7 +144439,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -143933,6 +145186,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -143955,7 +145215,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -144702,6 +145962,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -144724,7 +145991,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -145471,6 +146738,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -145493,7 +146767,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -146240,6 +147514,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -146262,7 +147543,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -147009,6 +148290,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -147031,7 +148319,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -147778,6 +149066,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -147800,7 +149095,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -148547,6 +149842,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -148569,7 +149871,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -149316,6 +150618,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -149338,7 +150647,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -150089,6 +151398,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -150107,7 +151423,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -150858,6 +152174,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -150876,7 +152199,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -151627,6 +152950,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -151645,7 +152975,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -152396,6 +153726,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -152414,7 +153751,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -153161,6 +154498,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -153273,7 +154617,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -154020,6 +155364,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -154042,7 +155393,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -154789,6 +156140,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -154811,7 +156169,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -155558,6 +156916,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -155580,7 +156945,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -156327,6 +157692,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 40.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -156349,7 +157721,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -157096,6 +158468,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": 2.0,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": 2.0,
@@ -157118,7 +158497,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -157865,6 +159244,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -157887,7 +159273,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -158634,6 +160020,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -158656,7 +160049,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -159407,6 +160800,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -159425,7 +160825,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -160172,6 +161572,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -161389,7 +162796,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -162136,6 +163543,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -162158,7 +163572,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -162905,6 +164319,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 5.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -162927,7 +164348,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -163674,6 +165095,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -163696,7 +165124,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -164443,6 +165871,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -164465,7 +165900,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -165212,6 +166647,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -165234,7 +166676,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -165981,6 +167423,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -166723,7 +168172,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -167474,6 +168923,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -168198,7 +169654,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -168945,6 +170401,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -168967,7 +170430,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -169714,6 +171177,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -169736,7 +171206,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -170483,6 +171953,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -170505,7 +171982,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -171252,6 +172729,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 40.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -171274,7 +172758,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -172021,6 +173505,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -172043,7 +173534,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -172790,6 +174281,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -172812,7 +174310,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -173559,6 +175057,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 40.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -173581,7 +175086,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -174328,6 +175833,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -174350,7 +175862,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -175101,6 +176613,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -175119,7 +176638,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -175870,6 +177389,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 30.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -175888,7 +177414,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -176635,6 +178161,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -176657,7 +178190,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -177404,6 +178937,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -177426,7 +178966,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -178177,6 +179717,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -178195,7 +179742,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -178946,6 +180493,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 8.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -178964,7 +180518,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -179711,6 +181265,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -180159,7 +181720,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -180910,6 +182471,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -180928,7 +182496,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -181679,6 +183247,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -181697,7 +183272,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -182448,6 +184023,13 @@
      "points_is_up_to": false,
      "points_clube": 8.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 8.0,
+     "is_promo": true
     }
    ]
   },
@@ -182466,7 +184048,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -183213,6 +184795,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -183235,7 +184824,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -183986,6 +185575,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -184004,7 +185600,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -184755,6 +186351,13 @@
      "points_is_up_to": true,
      "points_clube": 50.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": 50.0,
+     "is_promo": true
     }
    ]
   },
@@ -184773,7 +186376,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -185520,6 +187123,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -185542,7 +187152,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 60.0,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -186293,6 +187903,13 @@
      "points_is_up_to": false,
      "points_clube": 10.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 8.0,
+     "points_is_up_to": false,
+     "points_clube": 10.0,
+     "is_promo": true
     }
    ]
   },
@@ -186311,7 +187928,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -187062,6 +188679,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -187080,7 +188704,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-08-19T10:18:27.376457",
    "history": [
     {
@@ -187782,6 +189406,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -187800,7 +189431,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-09-02T13:57:27.053394",
    "history": [
     {
@@ -188404,6 +190035,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -188422,7 +190060,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-09-08T13:58:57.038470",
    "history": [
     {
@@ -188984,6 +190622,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 5.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -189002,7 +190647,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-09-11T13:56:14.554815",
    "history": [
     {
@@ -189543,6 +191188,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -189561,7 +191213,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-09-23T14:31:37.225033",
    "history": [
     {
@@ -190018,6 +191670,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -190036,7 +191695,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-09-28T17:52:03.933801",
    "history": [
     {
@@ -190458,6 +192117,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -190476,7 +192142,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-09-30T16:09:13.703129",
    "history": [
     {
@@ -190849,6 +192515,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 10.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -190867,7 +192540,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-10-05T18:57:06.315209",
    "history": [
     {
@@ -191240,6 +192913,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -191258,7 +192938,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-10-08T17:04:31.906152",
    "history": [
     {
@@ -191610,6 +193290,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -191628,7 +193315,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-10-13T17:14:08.350839",
    "history": [
     {
@@ -191945,6 +193632,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -191963,7 +193657,7 @@
    "is_promo": false,
    "is_new_partner": true,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-11-23T21:49:11.712419",
    "history": [
     {
@@ -192028,6 +193722,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -192046,7 +193747,7 @@
    "is_promo": true,
    "is_new_partner": true,
    "variation_pct": null,
-   "last_checked_at": "2026-12-02T07:23:18.984020",
+   "last_checked_at": "2026-12-03T12:08:26.022384",
    "first_seen_at": "2026-11-23T21:49:11.712419",
    "history": [
     {
@@ -192107,6 +193808,13 @@
     },
     {
      "captured_at": "2026-12-02T07:23:18.984020",
+     "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
      "points_is_up_to": true,
      "points_clube": null,
