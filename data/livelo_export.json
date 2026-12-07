@@ -1,5 +1,5 @@
 {
- "exported_at": "2026-12-06T18:23:11.775605+00:00",
+ "exported_at": "2026-12-07T23:27:14.377819+00:00",
  "partners": [
   {
    "id": 1,
@@ -16,7 +16,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -791,6 +791,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -813,7 +820,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -1588,6 +1595,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -1610,7 +1624,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 100.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -2385,6 +2399,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": 5.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 4.0,
      "points_is_up_to": false,
      "points_clube": 5.0,
@@ -2407,7 +2428,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -3182,6 +3203,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -3196,15 +3224,15 @@
    "name": "Fast Shop",
    "partner_url": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST",
    "currency": "R$",
-   "current_points": 2.0,
+   "current_points": 3.0,
    "current_points_is_up_to": true,
-   "current_points_previous": null,
+   "current_points_previous": 2.0,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": false,
+   "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 50.0,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -3983,6 +4011,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -4001,7 +4036,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -4780,6 +4815,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -4790,15 +4832,15 @@
    "name": "Renner",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/renner/RNN",
    "currency": "R$",
-   "current_points": 10.0,
+   "current_points": 6.0,
    "current_points_is_up_to": false,
    "current_points_previous": 2.0,
    "current_points_clube": null,
    "current_points_clube_previous": null,
    "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": 400.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 200.0,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -5577,6 +5619,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -5595,7 +5644,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -6374,6 +6423,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -6392,7 +6448,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -7171,6 +7227,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -7181,15 +7244,15 @@
    "name": "Beleza na web",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/beleza-na-web/BLZ",
    "currency": "R$",
-   "current_points": 10.0,
+   "current_points": 8.0,
    "current_points_is_up_to": true,
    "current_points_previous": 2.0,
    "current_points_clube": null,
    "current_points_clube_previous": null,
    "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": 400.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 300.0,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -7968,6 +8031,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 8.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -7986,7 +8056,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -8765,6 +8835,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -8783,7 +8860,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 100.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -9558,6 +9635,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 4.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -9580,7 +9664,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -10359,6 +10443,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -10369,15 +10460,15 @@
    "name": "Natura",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/natura/NTR",
    "currency": "R$",
-   "current_points": 6.0,
-   "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
-   "current_points_clube": 12.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points": 4.0,
+   "current_points_is_up_to": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 200.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -11156,6 +11247,13 @@
      "points_is_up_to": false,
      "points_clube": 12.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 4.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -11166,7 +11264,7 @@
    "name": "Hoteis com",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/hoteis/HTC",
    "currency": "R$",
-   "current_points": 4.0,
+   "current_points": 2.0,
    "current_points_is_up_to": true,
    "current_points_previous": null,
    "current_points_clube": null,
@@ -11174,7 +11272,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -11953,6 +12051,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -11963,15 +12068,15 @@
    "name": "O Boticario",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/o-boticario/BOT",
    "currency": "R$",
-   "current_points": 8.0,
-   "current_points_is_up_to": true,
-   "current_points_previous": 3.0,
+   "current_points": 3.0,
+   "current_points_is_up_to": false,
+   "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 166.7,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -12750,6 +12855,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -12768,7 +12880,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 50.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -13543,6 +13655,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": true,
+     "points_clube": 5.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": true,
      "points_clube": 5.0,
@@ -13557,15 +13676,15 @@
    "name": "Riachuelo",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/riachuelo/RCH",
    "currency": "R$",
-   "current_points": 5.0,
+   "current_points": 6.0,
    "current_points_is_up_to": true,
    "current_points_previous": 3.0,
-   "current_points_clube": 7.0,
+   "current_points_clube": 8.0,
    "current_points_clube_previous": 3.0,
    "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": 66.7,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 100.0,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -14343,6 +14462,13 @@
      "points": 5.0,
      "points_is_up_to": true,
      "points_clube": 7.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": 8.0,
      "is_promo": true
     }
    ]
@@ -14362,7 +14488,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -15137,6 +15263,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -15159,7 +15292,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -15938,6 +16071,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -15956,7 +16096,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -16735,6 +16875,13 @@
      "points_is_up_to": true,
      "points_clube": 3.0,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": 3.0,
+     "is_promo": false
     }
    ]
   },
@@ -16753,7 +16900,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -17532,6 +17679,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -17550,7 +17704,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -18329,6 +18483,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -18347,7 +18508,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -19126,6 +19287,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -19144,7 +19312,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -19923,6 +20091,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -19941,7 +20116,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -20716,6 +20891,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -20738,7 +20920,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -21513,6 +21695,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -21535,7 +21724,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -22310,6 +22499,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -22332,7 +22528,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -23107,6 +23303,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -23129,7 +23332,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -23904,6 +24107,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 4.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 4.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -23926,7 +24136,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -24701,6 +24911,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -24723,7 +24940,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 471.4,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -25498,6 +25715,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 80.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 80.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -25520,7 +25744,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -26295,6 +26519,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -26317,7 +26548,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -27092,6 +27323,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -27114,7 +27352,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -27889,6 +28127,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -27911,7 +28156,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -28686,6 +28931,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 6.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -28708,7 +28960,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -29483,6 +29735,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -29505,7 +29764,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 200.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -30284,6 +30543,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -30302,7 +30568,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -31081,6 +31347,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -31099,7 +31372,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -31878,6 +32151,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -31888,15 +32168,15 @@
    "name": "Midea",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/midea/MDI",
    "currency": "R$",
-   "current_points": 5.0,
-   "current_points_is_up_to": true,
+   "current_points": 1.0,
+   "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -32675,6 +32955,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -32693,7 +32980,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -33468,6 +33755,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 6.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -33490,7 +33784,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -34269,6 +34563,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -34279,15 +34580,15 @@
    "name": "LIVE!",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/live-oficial/LVE",
    "currency": "R$",
-   "current_points": 6.0,
+   "current_points": 1.0,
    "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -35066,6 +35367,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -35084,7 +35392,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -35863,6 +36171,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -35881,7 +36196,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -36656,6 +36971,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -36678,7 +37000,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -37453,6 +37775,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -37475,7 +37804,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -38254,6 +38583,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -38272,7 +38608,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 200.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -39051,6 +39387,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 15.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -39069,7 +39412,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -39848,6 +40191,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -39866,7 +40216,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -40641,6 +40991,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -40663,7 +41020,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -41442,6 +41799,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -41460,7 +41824,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -42239,6 +42603,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -42249,15 +42620,15 @@
    "name": "Beto Carrero World",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/beto-carrero/JBW",
    "currency": "R$",
-   "current_points": 2.0,
-   "current_points_is_up_to": false,
-   "current_points_previous": null,
+   "current_points": 8.0,
+   "current_points_is_up_to": true,
+   "current_points_previous": 2.0,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": false,
+   "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 300.0,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -43036,6 +43407,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 8.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -43046,15 +43424,15 @@
    "name": "Hope",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/hope/HPE",
    "currency": "R$",
-   "current_points": 6.0,
-   "current_points_is_up_to": true,
-   "current_points_previous": 2.0,
-   "current_points_clube": 8.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points": 2.0,
+   "current_points_is_up_to": false,
+   "current_points_previous": null,
+   "current_points_clube": 3.0,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 200.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -43833,6 +44211,13 @@
      "points_is_up_to": true,
      "points_clube": 8.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 3.0,
+     "is_promo": false
     }
    ]
   },
@@ -43844,14 +44229,14 @@
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/buser/BSR",
    "currency": "R$",
    "current_points": 2.0,
-   "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
-   "current_points_clube": 5.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points_is_up_to": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 0.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -44630,6 +45015,13 @@
      "points_is_up_to": false,
      "points_clube": 5.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -44640,15 +45032,15 @@
    "name": "Consórcio Magalu",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/consorcio-magalu/MGC",
    "currency": "R$",
-   "current_points": 60.0,
+   "current_points": 30.0,
    "current_points_is_up_to": true,
    "current_points_previous": 6.0,
    "current_points_clube": null,
    "current_points_clube_previous": null,
    "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": 900.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 400.0,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -45427,6 +45819,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 30.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -45445,7 +45844,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 0.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -46224,6 +46623,13 @@
      "points_is_up_to": true,
      "points_clube": 6.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": true,
+     "points_clube": 6.0,
+     "is_promo": true
     }
    ]
   },
@@ -46234,15 +46640,15 @@
    "name": "Crocs",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/crocs/CRO",
    "currency": "R$",
-   "current_points": 6.0,
+   "current_points": 2.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
-   "current_points_clube": 8.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 200.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -47021,6 +47427,13 @@
      "points_is_up_to": false,
      "points_clube": 8.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -47039,7 +47452,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -47814,6 +48227,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -47836,7 +48256,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -48611,6 +49031,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -48633,7 +49060,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -49408,6 +49835,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -49430,7 +49864,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -50209,6 +50643,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -50227,7 +50668,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -51006,6 +51447,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -51024,7 +51472,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -51799,6 +52247,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 6.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -51821,7 +52276,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -52600,6 +53055,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -52610,15 +53072,15 @@
    "name": "Posthaus",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/posthaus/PTH",
    "currency": "R$",
-   "current_points": 10.0,
-   "current_points_is_up_to": true,
+   "current_points": 1.0,
+   "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -53397,6 +53859,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -53409,13 +53878,13 @@
    "currency": "R$",
    "current_points": 12.0,
    "current_points_is_up_to": false,
-   "current_points_previous": null,
+   "current_points_previous": 10.0,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": false,
+   "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 20.0,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -54194,6 +54663,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 12.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -54212,7 +54688,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -54991,6 +55467,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -55009,7 +55492,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -55788,6 +56271,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -55798,15 +56288,15 @@
    "name": "Morana",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/morana/MRN",
    "currency": "R$",
-   "current_points": 8.0,
+   "current_points": 3.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 3.0,
-   "current_points_clube": 10.0,
-   "current_points_clube_previous": 3.0,
-   "is_promo": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 166.7,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -56585,6 +57075,13 @@
      "points_is_up_to": false,
      "points_clube": 10.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -56603,7 +57100,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 100.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -57382,6 +57879,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -57400,7 +57904,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -58179,6 +58683,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -58189,15 +58700,15 @@
    "name": "Max Titanium",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/max-titanium/SUP",
    "currency": "R$",
-   "current_points": 8.0,
+   "current_points": 1.0,
    "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -58976,6 +59487,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -58994,7 +59512,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -59773,6 +60291,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -59791,7 +60316,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -60570,6 +61095,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -60588,7 +61120,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -61367,6 +61899,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -61377,15 +61916,15 @@
    "name": "Loccitane au Bresil",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/loccitane-au-bresil/LCC",
    "currency": "R$",
-   "current_points": 8.0,
+   "current_points": 1.0,
    "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -62164,6 +62703,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -62182,7 +62728,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -62961,6 +63507,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -62971,7 +63524,7 @@
    "name": "Puket",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/puket/PKT",
    "currency": "R$",
-   "current_points": 3.0,
+   "current_points": 2.0,
    "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
@@ -62979,7 +63532,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -63755,6 +64308,13 @@
     {
      "captured_at": "2026-12-06T18:23:11.747198",
      "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
@@ -63768,15 +64328,15 @@
    "name": "Mondaine",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/mondaine/MDN",
    "currency": "R$",
-   "current_points": 12.0,
-   "current_points_is_up_to": true,
-   "current_points_previous": 2.0,
-   "current_points_clube": 15.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points": 2.0,
+   "current_points_is_up_to": false,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 500.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -64555,6 +65115,13 @@
      "points_is_up_to": true,
      "points_clube": 15.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -64567,13 +65134,13 @@
    "currency": "R$",
    "current_points": 2.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
-   "current_points_clube": 6.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 0.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -65352,6 +65919,13 @@
      "points_is_up_to": false,
      "points_clube": 6.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -65370,7 +65944,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -66149,6 +66723,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 7.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -66167,7 +66748,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -66942,6 +67523,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -66964,7 +67552,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -67739,6 +68327,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -67753,15 +68348,15 @@
    "name": "Colcci",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/colcci/GAM",
    "currency": "R$",
-   "current_points": 2.0,
+   "current_points": 3.0,
    "current_points_is_up_to": false,
-   "current_points_previous": null,
+   "current_points_previous": 2.0,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": false,
+   "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 50.0,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -68540,6 +69135,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -68552,13 +69154,13 @@
    "currency": "R$",
    "current_points": 2.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
-   "current_points_clube": 6.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 0.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -69337,6 +69939,13 @@
      "points_is_up_to": false,
      "points_clube": 6.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -70144,15 +70753,15 @@
    "name": "PneuStore",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/pneu-store/CPX",
    "currency": "R$",
-   "current_points": 1.0,
-   "current_points_is_up_to": false,
+   "current_points": 2.0,
+   "current_points_is_up_to": true,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": false,
+   "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -70931,6 +71540,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -70949,7 +71565,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 100.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -71724,6 +72340,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 6.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -71746,7 +72369,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -72521,6 +73144,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -72535,15 +73165,15 @@
    "name": "Seculus",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/seculus/SCL",
    "currency": "R$",
-   "current_points": 8.0,
-   "current_points_is_up_to": true,
-   "current_points_previous": 2.0,
-   "current_points_clube": 10.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points": 2.0,
+   "current_points_is_up_to": false,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 300.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -73322,6 +73952,13 @@
      "points_is_up_to": true,
      "points_clube": 10.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -73340,7 +73977,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 80.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -74115,6 +74752,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 18.0,
+     "points_is_up_to": false,
+     "points_clube": 20.0,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 18.0,
      "points_is_up_to": false,
      "points_clube": 20.0,
@@ -74137,7 +74781,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -74912,6 +75556,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -75352,15 +76003,15 @@
    "name": "Loccitane",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/loccitane/PRV",
    "currency": "R$",
-   "current_points": 8.0,
+   "current_points": 1.0,
    "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -76139,6 +76790,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -76157,7 +76815,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -76932,6 +77590,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -76954,7 +77619,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -77729,6 +78394,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -77751,7 +78423,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -78526,6 +79198,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -78548,7 +79227,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -79323,6 +80002,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -79345,7 +80031,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -80120,6 +80806,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -80142,7 +80835,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -80917,6 +81610,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -80939,7 +81639,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -81718,6 +82418,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -81736,7 +82443,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -82515,6 +83222,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -82533,7 +83247,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -83312,6 +84026,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -83330,7 +84051,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -84105,6 +84826,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -84127,7 +84855,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -84906,6 +85634,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 10.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -84916,15 +85651,15 @@
    "name": "Seus Ingressos",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/seus-ingressos/SIN",
    "currency": "R$",
-   "current_points": 3.0,
-   "current_points_is_up_to": true,
+   "current_points": 2.0,
+   "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -85703,6 +86438,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -85721,7 +86463,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 150.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -86500,6 +87242,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 30.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -86518,7 +87267,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -87293,6 +88042,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 10.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 10.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -87734,7 +88490,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -88509,6 +89265,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -88621,7 +89384,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -89400,6 +90163,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -89418,7 +90188,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -90197,6 +90967,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -90209,13 +90986,13 @@
    "currency": "R$",
    "current_points": 2.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
-   "current_points_clube": 6.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 0.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -90994,6 +91771,13 @@
      "points_is_up_to": false,
      "points_clube": 6.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -91012,7 +91796,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 100.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -91787,6 +92571,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 6.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 6.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -91809,7 +92600,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -92584,6 +93375,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -92598,15 +93396,15 @@
    "name": "Imaginarium",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/imaginarium/IMG",
    "currency": "R$",
-   "current_points": 2.0,
+   "current_points": 1.0,
    "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -93385,6 +94183,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -93395,15 +94200,15 @@
    "name": "Forever Liss",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/forever-liss/LSS",
    "currency": "R$",
-   "current_points": 2.0,
+   "current_points": 3.0,
    "current_points_is_up_to": false,
-   "current_points_previous": null,
+   "current_points_previous": 2.0,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": false,
+   "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 50.0,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -94182,6 +94987,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -94200,7 +95012,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -94979,6 +95791,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -94989,15 +95808,15 @@
    "name": "Probiótica",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/probiotica/PBT",
    "currency": "R$",
-   "current_points": 8.0,
+   "current_points": 1.0,
    "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -95776,6 +96595,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -95794,7 +96620,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -96569,6 +97395,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -96591,7 +97424,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -97370,6 +98203,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 32.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -97388,7 +98228,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -98167,6 +99007,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -98177,15 +99024,15 @@
    "name": "Lacoste",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/lacoste/LCT",
    "currency": "R$",
-   "current_points": 3.0,
+   "current_points": 2.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
+   "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 50.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -98964,6 +99811,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -98982,7 +99836,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -99763,7 +100617,14 @@
      "is_promo": false
     },
     {
-     "captured_at": "2026-12-06T18:23:11.747198",
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -99778,15 +100639,15 @@
    "name": "Technos",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/technos/TEC",
    "currency": "R$",
-   "current_points": 8.0,
+   "current_points": 2.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
-   "current_points_clube": 10.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 300.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -100565,6 +101426,13 @@
      "points_is_up_to": false,
      "points_clube": 10.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -101289,7 +102157,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -102064,6 +102932,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -102086,7 +102961,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -102861,6 +103736,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -102883,7 +103765,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -103658,6 +104540,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -104106,7 +104995,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -104885,6 +105774,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -104903,7 +105799,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -105682,6 +106578,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -105700,7 +106603,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -106475,6 +107378,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -106497,7 +107407,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -107272,6 +108182,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -107294,7 +108211,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -108073,6 +108990,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 12.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -108091,7 +109015,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -108872,7 +109796,14 @@
      "is_promo": false
     },
     {
-     "captured_at": "2026-12-06T18:23:11.747198",
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 35.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -108895,7 +109826,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -109674,6 +110605,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -109692,7 +110630,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -110471,6 +111409,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -110481,15 +111426,15 @@
    "name": "Monte Carlo",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/montecarlo/MCV",
    "currency": "R$",
-   "current_points": 3.0,
+   "current_points": 2.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
-   "current_points_clube": 6.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 50.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -111268,6 +112213,13 @@
      "points_is_up_to": false,
      "points_clube": 6.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -111286,7 +112238,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -112061,6 +113013,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -112083,7 +113042,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -112858,6 +113817,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -112880,7 +113846,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -113655,6 +114621,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 5.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -113677,7 +114650,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -114456,6 +115429,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -114474,7 +115454,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -115253,6 +116233,13 @@
      "points_is_up_to": false,
      "points_clube": 5.0,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": 5.0,
+     "is_promo": false
     }
    ]
   },
@@ -115271,7 +116258,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -116046,6 +117033,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 4.0,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": 4.0,
@@ -116068,7 +117062,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -116843,6 +117837,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -117577,15 +118578,15 @@
    "name": "Fóssil",
    "partner_url": "https://www.livelo.com.br/juntar-pontos/parceiros/fossil/SCS",
    "currency": "R$",
-   "current_points": 8.0,
+   "current_points": 2.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 2.0,
-   "current_points_clube": 10.0,
-   "current_points_clube_previous": 2.0,
-   "is_promo": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 300.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -118364,6 +119365,13 @@
      "points_is_up_to": false,
      "points_clube": 10.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -118382,7 +119390,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -119161,6 +120169,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -119179,7 +120194,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -119958,6 +120973,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -119968,15 +120990,15 @@
    "name": "Avis",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/avis/VNT",
    "currency": "U$",
-   "current_points": 20.0,
-   "current_points_is_up_to": true,
-   "current_points_previous": 5.0,
-   "current_points_clube": 30.0,
-   "current_points_clube_previous": 5.0,
-   "is_promo": true,
+   "current_points": 5.0,
+   "current_points_is_up_to": false,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 300.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -120755,6 +121777,13 @@
      "points_is_up_to": true,
      "points_clube": 30.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -120773,7 +121802,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -121552,6 +122581,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -121570,7 +122606,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -122345,6 +123381,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 5.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -122367,7 +123410,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -123142,6 +124185,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -123582,15 +124632,15 @@
    "name": "Euro",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/euro/EUR",
    "currency": "R$",
-   "current_points": 8.0,
+   "current_points": 1.0,
    "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -124369,6 +125419,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -124387,7 +125444,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -125166,6 +126223,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 5.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -125813,7 +126877,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -126588,6 +127652,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -126610,7 +127681,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -127385,6 +128456,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 11.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 11.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -127407,7 +128485,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -128182,6 +129260,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -128204,7 +129289,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -128979,6 +130064,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -129001,7 +130093,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -129776,6 +130868,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -129798,7 +130897,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -130573,6 +131672,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -130595,7 +131701,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -131370,6 +132476,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 4.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -131392,7 +132505,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -132167,6 +133280,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -132181,15 +133301,15 @@
    "name": "Budget",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/budget/VBU",
    "currency": "U$",
-   "current_points": 20.0,
-   "current_points_is_up_to": true,
-   "current_points_previous": 5.0,
-   "current_points_clube": 30.0,
-   "current_points_clube_previous": 5.0,
-   "is_promo": true,
+   "current_points": 5.0,
+   "current_points_is_up_to": false,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 300.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -132968,6 +134088,13 @@
      "points_is_up_to": true,
      "points_clube": 30.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -132986,7 +134113,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -133765,6 +134892,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -133783,7 +134917,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -134558,6 +135692,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 6.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -134580,7 +135721,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -135359,6 +136500,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -135377,7 +136525,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 100.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -136156,6 +137304,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 12.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -136174,7 +137329,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -136949,6 +138104,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -136971,7 +138133,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -137746,6 +138908,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -137768,7 +138937,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -138543,6 +139712,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -138565,7 +139741,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -139340,6 +140516,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": 4.0,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": 4.0,
@@ -139362,7 +140545,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -140137,6 +141320,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -140159,7 +141349,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -140934,6 +142124,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -141270,7 +142467,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -142045,6 +143242,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -142067,7 +143271,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -142842,6 +144046,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -142864,7 +144075,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 50.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -143639,6 +144850,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 6.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 6.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -143661,7 +144879,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -144436,6 +145654,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -145087,7 +146312,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -145866,6 +147091,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -145884,7 +147116,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -146663,6 +147895,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -146681,7 +147920,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -147456,6 +148695,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -148198,7 +149444,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -148973,6 +150219,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -148995,7 +150248,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -149770,6 +151023,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -149792,7 +151052,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -150567,6 +151827,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -150589,7 +151856,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -151364,6 +152631,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -151386,7 +152660,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -152161,6 +153435,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -152183,7 +153464,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -152958,6 +154239,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -152980,7 +154268,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -153755,6 +155043,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -153777,7 +155072,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -154552,6 +155847,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -154574,7 +155876,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 200.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -155353,6 +156655,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 18.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -155371,7 +156680,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -156150,6 +157459,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -156168,7 +157484,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -156947,6 +158263,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -156965,7 +158288,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -157744,6 +159067,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -157762,7 +159092,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -158537,6 +159867,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -158649,7 +159986,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -159424,6 +160761,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -159446,7 +160790,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -160221,6 +161565,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -160243,7 +161594,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -161018,6 +162369,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -161040,7 +162398,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -161815,6 +163173,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 40.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -161837,7 +163202,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -162612,6 +163977,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": 2.0,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": 2.0,
@@ -162634,7 +164006,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -163409,6 +164781,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -163431,7 +164810,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -164206,6 +165585,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -164228,7 +165614,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -165007,6 +166393,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -165025,7 +166418,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -165800,6 +167193,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -167017,7 +168417,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -167792,6 +169192,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -167814,7 +169221,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -168589,6 +169996,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 5.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -168611,7 +170025,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -169386,6 +170800,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -169408,7 +170829,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -170183,6 +171604,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -170205,7 +171633,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -170980,6 +172408,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -171002,7 +172437,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -171777,6 +173212,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -172519,7 +173961,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -173298,6 +174740,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -174022,7 +175471,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -174797,6 +176246,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -174819,7 +176275,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -175594,6 +177050,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -175616,7 +177079,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -176391,6 +177854,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -176413,7 +177883,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -177188,6 +178658,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 40.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -177210,7 +178687,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -177985,6 +179462,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -178007,7 +179491,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -178782,6 +180266,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 2.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -178804,7 +180295,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -179579,6 +181070,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 40.0,
      "points_is_up_to": true,
      "points_clube": null,
@@ -179601,7 +181099,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -180376,6 +181874,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -180398,7 +181903,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": 50.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -181177,6 +182682,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 9.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -181195,7 +182707,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -181974,6 +183486,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 30.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -181992,7 +183511,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -182767,6 +184286,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 3.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -182789,7 +184315,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -183564,6 +185090,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -183578,15 +185111,15 @@
    "name": "Civitatis",
    "partner_url": "https://www.livelo.com.br/juntar-pontos/parceiros/civitatis/CIV",
    "currency": "R$",
-   "current_points": 5.0,
-   "current_points_is_up_to": true,
+   "current_points": 1.0,
+   "current_points_is_up_to": false,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
-   "is_promo": true,
+   "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -184365,6 +185898,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -184375,15 +185915,15 @@
    "name": "Clube Bancorbrás",
    "partner_url": "https://www.livelo.com.br/juntar-pontos/parceiros/clube-bancorbras/BCR ",
    "currency": "R$",
-   "current_points": 20.0,
+   "current_points": 8.0,
    "current_points_is_up_to": false,
-   "current_points_previous": 8.0,
-   "current_points_clube": 25.0,
-   "current_points_clube_previous": 8.0,
-   "is_promo": true,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 150.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -185162,6 +186702,13 @@
      "points_is_up_to": false,
      "points_clube": 25.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 8.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -185180,7 +186727,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -185955,6 +187502,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -186403,7 +187957,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -187182,6 +188736,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 40.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -187200,7 +188761,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -187979,6 +189540,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -187997,7 +189565,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -188776,6 +190344,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -188794,7 +190369,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -189569,6 +191144,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -189591,7 +191173,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -190370,6 +191952,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -190380,15 +191969,15 @@
    "name": "Petlove Saúde",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/pet-love-saude/PVS",
    "currency": "R$",
-   "current_points": 15.0,
+   "current_points": 20.0,
    "current_points_is_up_to": true,
    "current_points_previous": 6.0,
-   "current_points_clube": 20.0,
+   "current_points_clube": 30.0,
    "current_points_clube_previous": 6.0,
    "is_promo": true,
    "is_new_partner": false,
-   "variation_pct": 150.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": 233.3,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -191167,6 +192756,13 @@
      "points_is_up_to": true,
      "points_clube": 20.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 20.0,
+     "points_is_up_to": true,
+     "points_clube": 30.0,
+     "is_promo": true
     }
    ]
   },
@@ -191185,7 +192781,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -191960,6 +193556,13 @@
     },
     {
      "captured_at": "2026-12-06T18:23:11.747198",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
      "points": 1.0,
      "points_is_up_to": false,
      "points_clube": null,
@@ -191982,7 +193585,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -192761,6 +194364,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 5.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -192772,14 +194382,14 @@
    "partner_url": "https://www.livelo.com.br/juntar-pontos/parceiros/telhanorte/TLN",
    "currency": "R$",
    "current_points": 1.0,
-   "current_points_is_up_to": false,
+   "current_points_is_up_to": true,
    "current_points_previous": null,
    "current_points_clube": null,
    "current_points_clube_previous": null,
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-12T10:51:25.427791",
    "history": [
     {
@@ -193558,6 +195168,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -193576,7 +195193,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-08-19T10:18:27.376457",
    "history": [
     {
@@ -194306,6 +195923,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -194324,7 +195948,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-09-02T13:57:27.053394",
    "history": [
     {
@@ -194956,6 +196580,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -194966,7 +196597,7 @@
    "name": "Nespresso",
    "partner_url": "https://www.livelo.com.br/juntar-pontos/parceiros/nespresso/NES",
    "currency": "R$",
-   "current_points": 5.0,
+   "current_points": 3.0,
    "current_points_is_up_to": true,
    "current_points_previous": null,
    "current_points_clube": null,
@@ -194974,7 +196605,7 @@
    "is_promo": true,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-09-08T13:58:57.038470",
    "history": [
     {
@@ -195564,6 +197195,13 @@
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 3.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
     }
    ]
   },
@@ -195582,7 +197220,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-09-11T13:56:14.554815",
    "history": [
     {
@@ -196151,6 +197789,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -196169,7 +197814,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-09-23T14:31:37.225033",
    "history": [
     {
@@ -196654,6 +198299,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -196672,7 +198324,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-09-28T17:52:03.933801",
    "history": [
     {
@@ -197122,6 +198774,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -197140,7 +198799,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-09-30T16:09:13.703129",
    "history": [
     {
@@ -197541,6 +199200,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 10.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -197559,7 +199225,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-10-05T18:57:06.315209",
    "history": [
     {
@@ -197960,6 +199626,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -197970,15 +199643,15 @@
    "name": "Localiza Assinatura",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/localiza-assinatura/LFL",
    "currency": "R$",
-   "current_points": 5.0,
-   "current_points_is_up_to": true,
-   "current_points_previous": 4.0,
-   "current_points_clube": 6.0,
-   "current_points_clube_previous": 4.0,
-   "is_promo": true,
+   "current_points": 4.0,
+   "current_points_is_up_to": false,
+   "current_points_previous": null,
+   "current_points_clube": null,
+   "current_points_clube_previous": null,
+   "is_promo": false,
    "is_new_partner": false,
-   "variation_pct": 25.0,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "variation_pct": null,
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-10-08T17:04:31.906152",
    "history": [
     {
@@ -198358,6 +200031,13 @@
      "points_is_up_to": true,
      "points_clube": 6.0,
      "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 4.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -198376,7 +200056,7 @@
    "is_promo": false,
    "is_new_partner": false,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-10-13T17:14:08.350839",
    "history": [
     {
@@ -198721,6 +200401,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -198739,7 +200426,7 @@
    "is_promo": false,
    "is_new_partner": true,
    "variation_pct": null,
-   "last_checked_at": "2026-12-06T18:23:11.747198",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-11-23T21:49:11.712419",
    "history": [
     {
@@ -198832,6 +200519,13 @@
      "points_is_up_to": false,
      "points_clube": null,
      "is_promo": false
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 1.0,
+     "points_is_up_to": false,
+     "points_clube": null,
+     "is_promo": false
     }
    ]
   },
@@ -198842,7 +200536,7 @@
    "name": "Karsten",
    "partner_url": "https://livelo.com.br/juntar-pontos/parceiros/karsten/KRS ",
    "currency": "R$",
-   "current_points": 1.0,
+   "current_points": 2.0,
    "current_points_is_up_to": true,
    "current_points_previous": null,
    "current_points_clube": null,
@@ -198850,7 +200544,7 @@
    "is_promo": true,
    "is_new_partner": true,
    "variation_pct": null,
-   "last_checked_at": "2026-12-03T12:08:26.022384",
+   "last_checked_at": "2026-12-07T23:27:14.348484",
    "first_seen_at": "2026-11-23T21:49:11.712419",
    "history": [
     {
@@ -198919,6 +200613,13 @@
     {
      "captured_at": "2026-12-03T12:08:26.022384",
      "points": 1.0,
+     "points_is_up_to": true,
+     "points_clube": null,
+     "is_promo": true
+    },
+    {
+     "captured_at": "2026-12-07T23:27:14.348484",
+     "points": 2.0,
      "points_is_up_to": true,
      "points_clube": null,
      "is_promo": true
